@@ -357,3 +357,128 @@ textarea { resize: vertical; }
     .flagship { padding: var(--card-space); }
     .flagship-role, .titan-grid { grid-template-columns: 1fr; }
 }
+
+/* 3 Targeted Roles & Tailored CV Downloads */
+.cv-downloads-container {
+    margin-top: 1.5rem;
+    padding-top: 1.15rem;
+    border-top: 1px dashed var(--line);
+}
+.cv-downloads-label {
+    font-size: .84rem;
+    font-weight: 700;
+    color: var(--olive);
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin-bottom: .65rem;
+}
+.cv-buttons-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .65rem;
+}
+.cv-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    padding: .5rem .85rem;
+    border: 1px solid var(--line);
+    border-radius: 9999px;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: .88rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all .2s ease;
+}
+.cv-pill:hover {
+    background: var(--olive);
+    color: var(--paper);
+    border-color: var(--olive);
+    text-decoration: none;
+}
+.cv-pill .badge {
+    font-size: .72rem;
+    padding: .15rem .45rem;
+    border-radius: 9999px;
+    background: rgba(69, 78, 52, 0.12);
+    color: var(--olive);
+    font-weight: 700;
+}
+.cv-pill:hover .badge {
+    background: rgba(255, 255, 255, 0.25);
+    color: var(--paper);
+}
+
+.roles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.25rem;
+}
+.role-card {
+    padding: 1.35rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.role-card-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .5rem;
+    margin-bottom: .35rem;
+}
+.role-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0;
+    color: var(--ink);
+}
+.role-card .role-onet {
+    font-size: .75rem;
+    font-weight: 700;
+    color: var(--olive);
+    white-space: nowrap;
+}
+.role-card p {
+    font-size: .92rem;
+    color: var(--muted);
+    line-height: 1.55;
+    margin-bottom: .85rem;
+}
+.role-skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+    margin-bottom: 1.15rem;
+}
+.role-tag {
+    font-size: .75rem;
+    font-weight: 600;
+    padding: .2rem .5rem;
+    border-radius: .35rem;
+    background: var(--panel);
+    color: var(--ink);
+}
+.role-card .role-download {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    font-size: .88rem;
+    font-weight: 700;
+    color: var(--olive);
+    text-decoration: none;
+    padding: .4rem 0;
+}
+.role-card .role-download:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 58rem) {
+    .roles-grid { grid-template-columns: 1fr; }
+}
+

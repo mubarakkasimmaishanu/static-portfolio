@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "profile": {
+    "name": "Mubarak Kasim Maishanu",
+    "headline": "Full-Stack, Mobile & Backend Software Engineer • React, React Native, Node.js & Cloud Systems",
+    "location": "Zaria, Kaduna State, Nigeria (Open to Remote / Hybrid)",
+    "email": "khankingmubcy@gmail.com",
+    "phone": "+234 906 850 0544",
+    "summary": "Software Engineer with 5 years of experience (2021–Present) delivering production web applications, React Native mobile applications, and resilient Node.js / PHP backend APIs with transactional database design and automated CI/CD releases."
+  },
+  "links": {
+    "site": "https://mubarakdev.vercel.app/",
+    "github": "https://github.com/mubarakkasimmaishanu",
+    "linkedin": "https://linkedin.com/in/mubarak-kasim-maishanu-526839191"
+  },
+  "roles": {
+    "fullstack": {
+      "title": "Full-Stack Software Engineer",
+      "headline": "Full-Stack Software Engineer • React, React Native, Node.js & AI Systems",
+      "onet_code": "15-1252.00",
+      "target_jobs": ["Full-Stack Engineer", "Software Engineer", "MERN Stack Developer", "Web & Mobile Developer"],
+      "cv_pdf": "assets/CV-FullStack.pdf"
+    },
+    "mobile": {
+      "title": "Mobile & Frontend Engineer",
+      "headline": "Mobile & Frontend Software Engineer • React Native, Expo, React & TypeScript",
+      "onet_code": "15-1252.00",
+      "target_jobs": ["Mobile Application Developer", "React Native Developer", "Frontend Engineer", "Cross-Platform Mobile Developer"],
+      "cv_pdf": "assets/CV-Mobile.pdf"
+    },
+    "backend": {
+      "title": "Backend & Systems Engineer",
+      "headline": "Backend & Systems Engineer • Node.js, Express, PHP/Laravel & Relational SQL",
+      "onet_code": "15-1252.00",
+      "target_jobs": ["Backend Engineer", "API Developer", "Node.js Developer", "PHP / Laravel Developer", "Database & Systems Engineer"],
+      "cv_pdf": "assets/CV-Backend.pdf"
+    }
+  },
+  "experience": [
+    {
+      "org": "Cizer Consultant",
+      "title": "Software Engineer",
+      "type": "Contract",
+      "date": "Concluded October 2026",
+      "location": "Kaduna, Nigeria",
+      "highlights": [
+        "Architected client fintech utility platforms supporting automated wallet funding, airtime/data vending, electricity billing, and biometric PIN authorization.",
+        "Engineered Node.js backend endpoints with Google Gemini 2.0 Flash for structured conversational assistance with deterministic offline fallback logic.",
+        "Automated deployment workflows using GitHub Actions and Vercel serverless functions, maintaining sub-second API responses across 10,000+ monthly transaction cycles."
+      ]
+    },
+    {
+      "org": "Independent Projects & Contract Development",
+      "title": "Software Engineer",
+      "type": "Contract / Independent",
+      "date": "2021 – Present",
+      "location": "Zaria, Nigeria",
+      "highlights": [
+        "Delivered 6+ full-stack web, mobile, and API systems across telecom billing, inter-city transit booking, public verification, and institutional management.",
+        "Engineered responsive JavaScript and TypeScript interfaces using React and React Native, achieving sub-second load times and 100% responsive layout coverage.",
+        "Designed robust SQL database architectures across MySQL and SQLite, enforcing schema normalization, indexing, and ACID transactions for multi-tenant data safety."
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "SaukiGlobal Mobile",
+      "type": "Mobile Application & Web Platform",
+      "url": "https://saukiglobal.com",
+      "play_store": "https://play.google.com/store/apps/details?id=com.saukiglobal.app",
+      "repo": "https://github.com/mubarakkasimmaishanu/saukiglobal-mobile",
+      "contract_date": "Concluded March 2026",
+      "depth": 4,
+      "skills": ["React Native", "Expo", "TypeScript", "React", "Vite", "TanStack Query", "React Hook Form", "Zod", "expo-secure-store"],
+      "evidence": ["Google Play Store v1.0.4 release", "Live web portal", "Zero-refresh live wallet reconciliation", "Telco carrier prefix auto-detection"]
+    },
+    {
+      "name": "BuyDigital Services",
+      "type": "Digital Exam PIN & Telecom Vending Platform",
+      "url": "https://buydigital.ng",
+      "contract_date": "Concluded November 2025",
+      "depth": 4,
+      "skills": ["Yii2 Advanced", "PHP", "MySQL", "JavaScript", "REST APIs", "Payment Gateway Integration"],
+      "evidence": ["Live production deployment buydigital.ng", "Automated JAMB/WAEC/NECO PIN generation", "Commission tracking", "MySQL transaction safety"]
+    },
+    {
+      "name": "Ride Corridor Transit",
+      "type": "Inter-City Ride-Sharing & Transit Platform",
+      "repo": "https://github.com/mubarakkasimmaishanu/Ride",
+      "depth": 3,
+      "skills": ["Expo (React Native)", "React", "Node.js (Express)", "TypeScript", "SQLite (WAL mode)", "REST APIs", "JWT Auth"],
+      "evidence": ["3-tier monorepo architecture", "Atomic seat locks eliminating 100% double-booking race conditions", "Phased GPS coordinate-reveal privacy flow"]
+    },
+    {
+      "name": "Titan Verification Center",
+      "type": "Device Ownership & Handset Verification Platform",
+      "url": "https://titanverificationcenter.com",
+      "depth": 3,
+      "skills": ["Laravel", "PHP", "MySQL", "JavaScript", "REST APIs", "Barcode Scanning"],
+      "evidence": ["IMEI public check separation from protected owner records", "Laravel database transactions with automated rollback tests"]
+    },
+    {
+      "name": "ZPDMS",
+      "type": "Social Intervention & Empowerment Management Platform",
+      "repo": "https://github.com/mubarakkasimmaishanu/ZPDMS",
+      "depth": 3,
+      "skills": ["Yii2", "PHP", "MySQL", "Relational Database Design", "Audit Logging"],
+      "evidence": ["Enterprise distribution management across 13 wards and 584 polling units in Zaria Constituency"]
+    }
+  ]
+}
