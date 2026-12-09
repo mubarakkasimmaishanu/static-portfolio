@@ -64,6 +64,15 @@
   ],
   "artifacts": [
     {
+      "name": "NairaLedger",
+      "type": "Full-Stack Fintech Wallet & Transaction Management Platform",
+      "url": "https://nairaledger-wallet.vercel.app",
+      "repo": "https://github.com/mubarakkasimmaishanu/nairaledger",
+      "depth": 4,
+      "skills": ["React", "Vite", "Node.js (Express)", "MySQL", "Zod", "JWT Auth", "REST APIs"],
+      "evidence": ["Live cloud deployment on Vercel & TiDB Cloud MySQL", "Deadlock-free SELECT FOR UPDATE row locking", "Idempotent deposits and P2P transfers", "Live Admin user freeze and transaction oversight"]
+    },
+    {
       "name": "SaukiGlobal Mobile",
       "type": "Mobile Application & Web Platform",
       "url": "https://saukiglobal.com",
