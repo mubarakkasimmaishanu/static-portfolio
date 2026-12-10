@@ -965,10 +965,12 @@ h1, h2, h3, h4 {
 }
 
 .author-avatar {
-    display: inline-grid;
-    place-items: center;
-    width: 2.45rem;
-    height: 2.45rem;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.55rem;
+    height: 2.55rem;
     border-radius: 50%;
     background: var(--dark);
     color: #fff;
@@ -982,7 +984,7 @@ h1, h2, h3, h4 {
     color: var(--ink);
 }
 
-.peach-author span {
+.peach-author span:not(.author-avatar) {
     display: block;
     font-size: 0.78rem;
     color: var(--muted);
