@@ -64,6 +64,19 @@
   ],
   "artifacts": [
     {
+      "name": "STEMVerse Africa",
+      "type": "Offline-First Virtual STEM Laboratories (Top 10 / 100 — KAD ICT Hub Innovation Challenge 2026)",
+      "url": "https://stemverse-seven.vercel.app/",
+      "depth": 4,
+      "skills": ["Vue 3", "TypeScript", "Three.js", "Pinia", "Python", "Django", "Django REST Framework", "IndexedDB", "Electron"],
+      "evidence": [
+        "Top 10 out of 100 solutions at KAD ICT Hub Kaduna Innovation Challenge 2026 & STEM & Creativity Festival 7.0 (Nov 4, 2026)",
+        "Live interactive browser prototype on Vercel (Physics, Chemistry, Biology & Mathematics labs)",
+        "341 automated Django backend tests passing (1 skipped)",
+        "Offline-first IndexedDB persistence with asynchronous sync architecture"
+      ]
+    },
+    {
       "name": "NairaLedger",
       "type": "Full-Stack Fintech Wallet & Transaction Management Platform",
       "url": "https://nairaledger-wallet.vercel.app",
