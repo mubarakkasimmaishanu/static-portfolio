@@ -339,15 +339,20 @@
                     </div>
                 </article>
 
-                <article class="showcase-card">
-                    <div class="showcase-media">
-                        <img src="assets/images/errivo_new.png" alt="Ride Inter-City Transit interface" loading="lazy">
+                <article id="ride" class="showcase-card">
+                    <div class="showcase-media phone-pair">
+                        <img src="assets/images/ride/seat-booking.jpg" alt="Ride Inter-City Transit cabin seat booking and Paystack checkout" loading="lazy">
+                        <img src="assets/images/ride/boarding-pass.jpg" alt="Ride offline QR boarding pass and 4-digit highway boarding PIN" loading="lazy">
                     </div>
                     <div class="showcase-footer">
                         <div>
                             <p class="showcase-cat">CORRIDOR TRANSIT · EXPO, NODE.JS &amp; SQLITE WAL</p>
                             <h3>Ride Inter-City Transit</h3>
-                            <p class="showcase-desc">3-tier monorepo (Kaduna–Zaria–Kano) with atomic seat reservation locks and phased GPS privacy.</p>
+                            <p class="showcase-desc">3-tier monorepo (Kaduna–Zaria–Kano) with atomic seat locks, Paystack/wallet checkout, and offline QR boarding passes.</p>
+                            <div class="showcase-sublinks">
+                                <a href="#ride-case">Demo Video &amp; Screens &darr;</a>
+                                <a href="https://github.com/mubarakkasimmaishanu/Ride" target="_blank" rel="noopener">GitHub &nearr;</a>
+                            </div>
                         </div>
                         <a class="orange-go" href="https://github.com/mubarakkasimmaishanu/Ride" target="_blank" rel="noopener" aria-label="View Ride monorepo on GitHub">
                             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
@@ -356,14 +361,97 @@
                 </article>
             </div>
 
-            <!-- Additional notable engineering work -->
-            <div class="case-study-drawer" style="margin-top: 1.25rem; padding: 1rem 1.35rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;">
-                <div>
-                    <p class="eyebrow" style="margin-bottom: 0.2rem;">CIVIC &amp; ENTERPRISE DATA · YII2 PHP &amp; MYSQL</p>
-                    <strong style="font-size: 1rem;">ZPDMS Social Intervention Platform</strong> — Enterprise distribution &amp; audit system across 13 wards and 584 polling units in Zaria Constituency.
+            <!-- Deep-Dive Case Study Accordion: Ride Inter-City Transit (Video + Real Screens) -->
+            <details id="ride-case" class="case-study-drawer">
+                <summary>
+                    <span>Watch Live Demo &amp; Screens: <strong>Ride Inter-City Transit (Kaduna – Zaria – Kano)</strong></span>
+                    <span class="drawer-pill">Demo Video + 4 Mobile Screens &darr;</span>
+                </summary>
+                <div class="case-study-body">
+                    <div class="case-columns">
+                        <div>
+                            <h4>Atomic Seat Locking &amp; Checkout</h4>
+                            <p>Enforces max 4 passengers per saloon using SQLite WAL atomic reservation locks, paired with instant Ride Cash Wallet and Paystack checkout (Card, Bank Transfer, USSD).</p>
+                        </div>
+                        <div>
+                            <h4>Offline QR Pass &amp; Safe Hub Privacy</h4>
+                            <p>Unlocks exact pickup micro-spots, vehicle plate, and driver details only after payment—issuing an offline QR pass + 4-digit boarding PIN that works in highway dead zones.</p>
+                        </div>
+                        <div>
+                            <h4>Driver Partner Console</h4>
+                            <p>Dedicated NURTW/RTEAN accredited driver console for route publishing, 4-digit passenger PIN verification, and 93% net earnings settlement tracking.</p>
+                        </div>
+                    </div>
+                    <div class="ride-demo-wrap">
+                        <figure class="ride-video-box">
+                            <video controls playsinline preload="metadata" poster="assets/images/ride/onboarding-zaria.jpg">
+                                <source src="assets/ride/ride-demo.mp4" type="video/mp4">
+                            </video>
+                            <figcaption>00 / Live App Walkthrough Demo</figcaption>
+                        </figure>
+                        <div class="titan-shots sauki-shots ride-shots">
+                            <figure>
+                                <img src="assets/images/ride/onboarding-zaria.jpg" alt="Ride ABU Samaru Zaria Gateway onboarding screen" loading="lazy">
+                                <figcaption>01 / Zaria Corridor Gateway</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="assets/images/ride/seat-booking.jpg" alt="Ride cabin seat selection and Paystack checkout" loading="lazy">
+                                <figcaption>02 / Cabin Seats &amp; Paystack</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="assets/images/ride/boarding-pass.jpg" alt="Ride paid offline QR boarding pass and pickup spot" loading="lazy">
+                                <figcaption>03 / Offline QR Boarding Pass</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="assets/images/ride/driver-console.jpg" alt="Ride NURTW accredited driver partner console" loading="lazy">
+                                <figcaption>04 / Driver Partner Console</figcaption>
+                            </figure>
+                        </div>
+                    </div>
                 </div>
-                <a class="drawer-pill" href="https://github.com/mubarakkasimmaishanu/ZPDMS" target="_blank" rel="noopener">View on GitHub &nearr;</a>
-            </div>
+            </details>
+
+            <!-- Deep-Dive Case Study Accordion: ZPDMS Civic & Distribution System -->
+            <details id="zpdms-case" class="case-study-drawer">
+                <summary>
+                    <span>Explore Civic Platform &amp; Executive Dashboard: <strong>ZPDMS Zaria (13 Wards &amp; 584 Polling Units)</strong></span>
+                    <span class="drawer-pill">4 Screens + 5-Level RBAC &darr;</span>
+                </summary>
+                <div class="case-study-body">
+                    <div class="case-columns">
+                        <div>
+                            <h4>5-Level Operational RBAC</h4>
+                            <p>Role-scoped portals for Super Admin, Distribution Officers, Ward Chairmen, Polling Unit Chairmen, and Data Entry teams across all 13 wards and 584 polling units in Zaria Constituency.</p>
+                        </div>
+                        <div>
+                            <h4>Quota Locks &amp; QR Verification</h4>
+                            <p>Features Chairman Approval &amp; Akwati Quota Locks, Batch A4 QR Receipt printing, and Store QR &amp; Photo Scanner workflows to prevent duplicate relief claims.</p>
+                        </div>
+                        <div>
+                            <h4>Warehouse &amp; Public Transparency</h4>
+                            <p>Tracks 16,728+ warehouse relief units, distribution handovers, and 10 priority humanitarian intervention sectors with a companion public constituency portal. <a href="https://github.com/mubarakkasimmaishanu/ZPDMS" target="_blank" rel="noopener" style="color: var(--orange); font-weight: 700;">View GitHub &nearr;</a></p>
+                        </div>
+                    </div>
+                    <div class="titan-shots">
+                        <figure>
+                            <img src="assets/images/zpdms/executive-dashboard.jpg" alt="ZPDMS 5-level RBAC Executive Dashboard covering 13 wards and 584 polling units" loading="lazy">
+                            <figcaption>01 / 5-Level RBAC Executive Dashboard</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="assets/images/zpdms/public-hero.jpg" alt="ZPDMS Digital Beneficiary and Palliative Distribution public portal" loading="lazy">
+                            <figcaption>02 / Digital Beneficiary Public Portal</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="assets/images/zpdms/constituency-overview.jpg" alt="ZPDMS Zaria constituency overview and empowerment metrics" loading="lazy">
+                            <figcaption>03 / Constituency Impact Overview</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="assets/images/zpdms/intervention-pillars.jpg" alt="ZPDMS 10 priority humanitarian relief and empowerment pillars" loading="lazy">
+                            <figcaption>04 / 10 Priority Intervention Pillars</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </details>
 
             <!-- Deep-Dive Case Study Accordion: SaukiGlobal Android Fintech & Agency Platform -->
             <details id="saukiglobal-case" class="case-study-drawer">
