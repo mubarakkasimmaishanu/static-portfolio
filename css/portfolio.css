@@ -816,6 +816,23 @@ h1, h2, h3, h4 {
     background: #EFEFEF;
 }
 
+.sauki-shots {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.sauki-shots img {
+    aspect-ratio: 9 / 16;
+    max-height: 22rem;
+    padding: 0.5rem;
+    background: #1A1A1A;
+}
+
+@media (max-width: 50rem) {
+    .sauki-shots {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 .titan-shots figcaption {
     padding: 0.6rem 0.85rem;
     font-size: 0.78rem;
